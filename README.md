@@ -121,7 +121,7 @@ In the time before his passing, Brian generously endowed a scholarship that is a
     <div class="caption">Brian Jacot ‘77, MS ‘85</div>
 
     <!-- Performances Section -->
-    <h2>2025 Performances</h2>
+    <h2>2026 Performances</h2>
 
     <p>We will be performing three times in the Rochester area this season:</p>
 
