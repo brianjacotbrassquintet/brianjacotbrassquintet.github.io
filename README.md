@@ -127,19 +127,21 @@ In the time before his passing, Brian generously endowed a scholarship that is a
 
     <ul>
         <li>• Thursday, December 17, 6:00-7:00 PM at Eastview Mall in Victor, NY (near Williams Sonoma)
-        <a href="https://www.eastviewmall.com/event/holiday-performance-series/" 
+       <li> <a href="https://www.eastviewmall.com/event/holiday-performance-series/" 
        target="_blank" 
        style="color: gold; text-decoration: underline;">
-        Eastview Mall Holiday Performance Lineup</a></li>
-        </ul>
+        Eastview Mall Holiday Performance Lineup
+        </a>
+
     
-        <li>• Saturday, December 19, 11:00 AM–1:00 PM at Wegmans in Pittsford, NY</li>
+        <li>• Saturday, December 19, 11:00 AM–1:00 PM at Wegmans in Pittsford, NY
           <li>• Sunday, December 20, 3:00-5:00 PM at Tavern Off Main, Canandaigua, NY
-         <a href="https://www.facebook.com/share/p/1A58oofTmq/" 
+         <li><a href="https://www.facebook.com/share/p/1A58oofTmq/" 
        target="_blank" 
        style="color: gold; text-decoration: underline;">
-        Tavern Off Main December Entertainment Lineup</a></li>
-    </ul>
+        Tavern Off Main December Entertainment Lineup
+        </a>
+    
 
     <p>All events are free and open to the public.</p>
 
