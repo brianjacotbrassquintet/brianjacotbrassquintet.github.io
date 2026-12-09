@@ -123,11 +123,21 @@ In the time before his passing, Brian generously endowed a scholarship that is a
     <!-- Performances Section -->
     <h2>2025 Performances</h2>
 
-    <p>We will be performing twice in the Rochester area this season:</p>
+    <p>We will be performing three times in the Rochester area this season:</p>
 
     <ul>
-        <li>• Wednesday, December 10, 5:45–6:45 PM at Eastview Mall in Victor, NY (near the food court)</li>
-        <li>• Saturday, December 20, 11:00 AM–1:00 PM at Wegmans in Pittsford, NY</li>
+        <li>• Thursday, December 17, 6:00-7:00 PM at Eastview Mall in Victor, NY (near Williams Sonoma)</li>
+        <li> <a href="https://www.eastviewmall.com/event/holiday-performance-series/" 
+       target="_blank" 
+       style="color: gold; text-decoration: underline;">
+        Eastview Mall Holiday Performance Lineup
+    </a>
+        <li>• Saturday, December 19, 11:00 AM–1:00 PM at Wegmans in Pittsford, NY</li>
+          <li>• Sunday, December 20, 3:00-5:00 PM at Tavern Off Main, Canandaigua, NY</li>
+        <li> <a href="https://www.facebook.com/share/p/1A58oofTmq/" 
+       target="_blank" 
+       style="color: gold; text-decoration: underline;">
+        Tavern Off Main December Entertainment Lineup
     </ul>
 
     <p>Both events are free and open to the public.</p>
